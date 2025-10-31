@@ -15,7 +15,7 @@
 - ✅ **Works on** `{` or `[` starting bodies
 
 ## 📥 **Installation** (30 seconds)
-1. Save code as **`pretty_json_decoder.py`**
+1. Save code as **`cyrillic_decoder_extension.py`**
 2. **Burp** → **Extender** → **Extensions** → **Add**
 3. **Extension type:** `Python` → Select file → **Next!** ✅
 
